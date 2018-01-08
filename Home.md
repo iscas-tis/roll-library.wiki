@@ -1,4 +1,4 @@
-====== Regular Omega Language Learning (ROLL) ======
+# Regular Omega Language Learning (ROLL)
 
 
 ROLL is a Library of learning algorithms for ω-regular languages. It consists of all ω-regular learning algorithms available in the literature, namely
