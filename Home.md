@@ -1,7 +1,7 @@
 # Regular Omega Language Learning (ROLL)
 
 
-ROLL is a Library of learning algorithms for ω-regular languages. It consists of all ω-regular learning algorithms available in the literature, namely
+ROLL is a Library of learning algorithms for ω-regular languages. It consists of all full ω-regular learning algorithms available in the literature, namely
   - the learning algorithm for FDFAs
      * the algorithm in [5] learns three canonical FDFAs using observation tables, which is based on results in [3],
      * the algorithm in [6] learns three canonical FDFAs using classification trees;
