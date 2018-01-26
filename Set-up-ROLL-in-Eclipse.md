@@ -10,7 +10,7 @@ This tutorial has been tested on the following distributions:
 ## Set up ROLL in Eclipse
 
 1. first using following command to clone the repository to your local file system.
-
-    `git clone https://github.com/ISCAS-PMC/roll-library`
-
+`
+    git clone https://github.com/ISCAS-PMC/roll-library`
+`
 2. 
