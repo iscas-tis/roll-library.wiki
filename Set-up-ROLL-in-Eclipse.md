@@ -15,3 +15,5 @@ This tutorial has been tested on the following distributions:
     `git clone https://github.com/ISCAS-PMC/roll-library`
 
 2. Import roll-library as Maven Existing Projects.
+
+Now you should be able to run ROLL as a java application by choosing run.main.ROLL as the main class.
