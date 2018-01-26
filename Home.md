@@ -9,7 +9,7 @@ ROLL is a Library of learning algorithms for ω-regular languages. It consists o
      * the algorithm in [4] learns a Büchi automaton by combining L<sup>*</sup> algorithm [1] and results in [2],
      * the algorithm in [6] learns the Büchi automata via learning three canonical FDFAs.
   
-The ROLL library is implemented in JAVA. Its DFA operations are delegated to the [dk.brics.automaton](http://www.brics.dk/automaton/) package. We use [RABIT](http://www.languageinclusion.org/doku.php?id=tools) tool to check the equivalence of two Büchi automata. For more information, we refer you to our [tool website](http://iscasmc.ios.ac.cn/roll).
+The ROLL library is implemented in JAVA. Its DFA operations are delegated to the [dk.brics.automaton](http://www.brics.dk/automaton/) package. We use [RABIT](http://www.languageinclusion.org/doku.php?id=tools) tool to check the equivalence of two Büchi automata. For more information, please visit our [tool website](http://iscasmc.ios.ac.cn/roll).
 
 ----
 
