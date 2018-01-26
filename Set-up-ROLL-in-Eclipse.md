@@ -8,3 +8,7 @@ This tutorial has been tested on the following distributions:
 - [SPOT](https://spot.lrde.epita.fr) (only if you want to run some Unit tests via autfilt in SPOT)
 
 ## Set up ROLL in Eclipse
+
+1. first using following command to clone the repository.
+
+git clone https://github.com/ISCAS-PMC/roll-library
