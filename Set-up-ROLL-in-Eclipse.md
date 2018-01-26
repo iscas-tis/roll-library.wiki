@@ -7,4 +7,4 @@ This tutorial has been tested on the following distributions:
 - Javacc plugin in Eclipse
 - [SPOT](https://spot.lrde.epita.fr) (only if you want to run some Unit tests via autfilt in SPOT)
 
-## Set up ePMC in Eclipse
+## Set up ROLL in Eclipse
