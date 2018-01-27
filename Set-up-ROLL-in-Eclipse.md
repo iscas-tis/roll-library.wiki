@@ -16,4 +16,4 @@ This tutorial has been tested on the following distributions:
 
 2. Import roll-library as Maven Existing Projects.
 
-Now you should be able to run ROLL as a java application by choosing run.main.ROLL as the main class.
+You may have life cycle problem with Javacc in pom.xml but this can be fixed by the operations suggested by Eclipse. Then you should be able to run ROLL as a java application by choosing roll.main.ROLL as the main class.
